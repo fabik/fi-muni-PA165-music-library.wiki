@@ -4,6 +4,6 @@ Let us introduce you the Music Library used for managing songs. Each song has a 
 
 ![Use case diagram](https://user-images.githubusercontent.com/32193055/32052801-9df8eb62-ba59-11e7-88d1-7a7bc6ef75ee.png)
 
-## class diagram
+## Class diagram
 
 ![Class diagram](https://user-images.githubusercontent.com/32193055/32054162-cf7f6ffe-ba5d-11e7-950c-b77d2738bd7a.png)

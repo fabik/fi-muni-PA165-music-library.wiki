@@ -2,4 +2,4 @@ Let us introduce you the Music Library used for managing songs. Each song has a 
 
 ## Use case diagram
 
-![Use case diagram](https://user-images.githubusercontent.com/32193055/32052336-3ffd475c-ba58-11e7-94ec-9d14cbf09f2c.png)
+![Use case diagram](https://user-images.githubusercontent.com/32193055/32052801-9df8eb62-ba59-11e7-88d1-7a7bc6ef75ee.png)
